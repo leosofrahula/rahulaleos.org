@@ -1,0 +1,311 @@
+{
+  "settings": {
+    "announcement": "The Pride — Volume 01 is coming. Submissions open to all members and Old Rahulians.",
+    "announcementOn": true,
+    "contactEmail": "hello@rahulaleos.org",
+    "contactPhone": "+94 77 000 0000",
+    "address": "Leo Club of Rahula College, Rahula College, Rahula Junction, Matara 81000, Sri Lanka",
+    "joinEmail": "join@rahulaleos.org",
+    "stats": {
+      "members": 60,
+      "projects": 25,
+      "years": 8,
+      "lives": 4500
+    }
+  },
+  "projects": [
+    {
+      "id": "prj-coastal",
+      "slug": "coastal-cleanup",
+      "title": "Coastal Cleanup: Our Beach, Our Duty",
+      "titleSi": "වෙරළ පිරිසිදු කිරීම",
+      "category": "Environment",
+      "date": "2025-11-16",
+      "location": "Polhena & Wellamadama, Matara",
+      "image": "/assets/img/project-beach.jpg",
+      "excerpt": "An early-morning beach cleanup with reef awareness sessions, in partnership with local authorities — because the Indian Ocean is the doorstep of every Rahula Leo.",
+      "body": "## The sea is our neighbour\n\nMatara lives facing the Indian Ocean. Coastal plastic harms the beaches we grow up on and the reefs that protect our coast.\n\nRahula Leos brought together a coastal cleanup crew, working with local authorities and conservation groups across Polhena and Wellamadama beaches. Members collected plastic waste and separated it for recycling centres, while conservation friends led short reef awareness sessions before everyone got to work.\n\n### What we did\n\n- Early-morning beach cleanups across two stretches of coastline\n- Segregated waste collection with local recycling partners\n- Reef and marine life awareness sessions for members\n- Signage and follow-up cleanups scheduled through the year\n\n### Next\n\nOur environment team is planning a coastal awareness campaign with local schools so that every cleanup leaves more awareness behind than the year before.",
+      "gallery": [
+        "/assets/img/project-beach.jpg",
+        "/assets/img/hero.jpg"
+      ],
+      "videoUrl": "",
+      "participants": "60",
+      "beneficiaries": "1500",
+      "hours": "180",
+      "featured": false,
+      "status": "published",
+      "createdAt": "2025-11-17T09:00:00.000Z"
+    },
+    {
+      "id": "prj-vesak",
+      "slug": "pahan-pirith-vesak",
+      "title": "Pahan Pirith & Vesak Dansala",
+      "titleSi": "පහන් පිරිත් දන්සැල",
+      "category": "Culture & Community",
+      "date": "2025-05-12",
+      "location": "Rahula College & Matara town",
+      "image": "/assets/img/project-beach.jpg",
+      "excerpt": "Bringing the school and the community together for Vesak — lantern making with primary children, a pirith chanting evening, and a free dansala open to everyone passing the school gates.",
+      "body": "## Faith, shared\n\nVesak is the calendar's warmest week in Matara, and Rahula Leos make sure the school is part of it. Our members build lanterns with the primary section, organise a pirith chanting evening on the school grounds, and run a free dansala on the road outside the gates — no registration, no tickets, everyone welcome.\n\n### The programme\n\n- Lantern-making workshops with primary school children\n- Pirith chanting evening led by visiting monks\n- Vesak lantern display and decoration across the school premises\n- A dansala serving hundreds of passers-by free of charge\n\n### Why we do it\n\nCelebrations build community as much as services do. When the school opens its gates to the town, the town learns who our Leos are — and our young members learn that giving is joyful.",
+      "gallery": [
+        "/assets/img/project-beach.jpg"
+      ],
+      "videoUrl": "",
+      "participants": "50",
+      "beneficiaries": "900",
+      "hours": "260",
+      "featured": false,
+      "status": "published",
+      "createdAt": "2025-06-01T09:20:00.000Z"
+    },
+    {
+      "id": "prj-exuberance",
+      "slug": "exuberance",
+      "title": "Exuberance",
+      "titleSi": "උද්දාමය · The energy to keep going",
+      "category": "Education & Motivation",
+      "date": "2024-02-05",
+      "location": "Online & Matara",
+      "image": "/assets/img/fellowship.jpg",
+      "excerpt": "Our motivational content series — sharing encouragement, study guidance and stories of ordinary courage with students through our social media pages, reaching thousands of young minds.",
+      "body": "## Encouragement, at scale\n\nExuberance began as a simple question: how do you help students you cannot physically reach? The answer was to meet them where they already are — online.\n\nThrough our social media pages, Rahula Leos publish motivational pieces, practical study guidance, and interviews with people who have built meaningful lives from modest beginnings. Each post is written and designed by members, in English and Sinhala, focused on ordinary courage rather than celebrity.\n\n### Programme strands\n\n- Daily motivational posts tailored to the school calendar — O/L and A/L seasons\n- Study tips and wellbeing reminders during exam periods\n- Stories of former Rahula students and community role models\n- Livestreamed Q&A sessions with guest speakers\n\n### From a post to a movement\n\nWhat started as a hashtag became one of our most recognised programmes, nominated and awarded at District level. The message never changed: your circumstances do not decide your ceiling.",
+      "gallery": [
+        "/assets/img/fellowship.jpg",
+        "/assets/img/about-classroom.jpg"
+      ],
+      "videoUrl": "",
+      "participants": "45",
+      "beneficiaries": "12000",
+      "hours": "300",
+      "featured": false,
+      "status": "published",
+      "createdAt": "2025-06-01T09:15:00.000Z"
+    },
+    {
+      "id": "prj-nayakathwayata-athwelak",
+      "slug": "nayakathwayata-athwelak",
+      "title": "Nayakathwayata Athwelak",
+      "titleSi": "නායකත්වයට ඇත්වෙලක් · A hand up into leadership",
+      "category": "Leadership & Youth",
+      "date": "2023-07-22",
+      "location": "Rural schools, Matara District",
+      "image": "/assets/img/project-nayakathwaya.jpg",
+      "excerpt": "A leadership development programme for students of low-resource schools in the Matara District — building confidence, communication and personality through workshops led by our own Leos.",
+      "body": "## Leadership is a skill, not a birthright\n\nIn many rural schools, students have talent in abundance but few chances to practice leading. Nayakathwayata Athwelak was designed to change that.\n\nOur Leos designed a workshop series that travels to schools with limited resources across the Matara District. Sessions are practical: speaking in front of a room, chairing a discussion, planning a small service project of one's own, and putting leadership on paper with a portfolio.\n\n### The programme\n\n- Communication and public-speaking practice with real audiences\n- Team challenges: planning, budgeting and running a mini project\n- Personality and confidence sessions with guest facilitators\n- Every participant designs a small community action of their own\n\n### Results\n\nBy the end of each cycle, students who once would not raise a hand were chairing their own planning meetings. Several went on to start service initiatives back in their own schools.",
+      "gallery": [
+        "/assets/img/project-nayakathwaya.jpg",
+        "/assets/img/leadership-workshop.jpg"
+      ],
+      "videoUrl": "",
+      "participants": "35",
+      "beneficiaries": "320",
+      "hours": "520",
+      "featured": true,
+      "status": "published",
+      "createdAt": "2025-06-01T09:10:00.000Z"
+    },
+    {
+      "id": "prj-suwasariyata-athwelak",
+      "slug": "suwasariyata-athwelak",
+      "title": "Suwasariyata Athwelak",
+      "titleSi": "සුවසැරියට ඇත්වෙලක් · A helping hand for better health",
+      "category": "Health & Eldercare",
+      "date": "2023-03-11",
+      "location": "Elders' homes, Matara District",
+      "image": "/assets/img/project-suwasariya.jpg",
+      "excerpt": "A health camp for under-resourced elders' homes across the Matara District — bringing doctors, medicines, spectacles and a day of fellowship to residents who are too often forgotten.",
+      "body": "## Care for the people who took care of us\n\nMany elders' homes in the Matara District operate with devoted but overstretched staff. Medical check-ups, spectacles and simple medicines are often out of reach.\n\nSuwasariyata Athwelak brought together volunteer doctors, nurses and Rahula Leos for a full-day health camp: general check-ups, blood pressure and sugar screening, vision tests with donated spectacles, and a pharmacy counter where prescriptions were filled free of charge. Between check-ups, Leos served meals, sang with the residents, and simply listened.\n\n### What we delivered\n\n- Free medical check-ups for residents across multiple homes\n- Spectacles and essential medicines distributed at no cost\n- Referrals for residents needing follow-up treatment\n- A day of music, meals and company for every resident\n\n### The takeaway\n\nHealth is not only medicine. For the elders we met, an afternoon of being seen — and heard — mattered as much as the prescription.",
+      "gallery": [
+        "/assets/img/project-suwasariya.jpg"
+      ],
+      "videoUrl": "",
+      "participants": "28",
+      "beneficiaries": "240",
+      "hours": "320",
+      "featured": true,
+      "status": "published",
+      "createdAt": "2025-06-01T09:05:00.000Z"
+    },
+    {
+      "id": "prj-manudamin-perata",
+      "slug": "manudamin-perata",
+      "title": "Manudamin Perata",
+      "titleSi": "මනුදමින් පෙරට · Forward, with humanity",
+      "category": "Hunger & Livelihood",
+      "date": "2022-09-18",
+      "location": "Matara District",
+      "image": "/assets/img/project-manudamin.jpg",
+      "excerpt": "Our signature programme to provide dry rations and essential household goods to the most underprivileged families in our own community — because charity begins at home.",
+      "body": "## Charity begins at home\n\nManudamin Perata was born in 2022 from a simple observation: while we travelled far for projects, some of the people who needed us most were living in the lanes around our own school.\n\nWorking with divisional secretariat officers and our teachers, Rahula Leos identified families facing genuine hardship — elderly couples living alone, single-parent households, and families whose income had collapsed. Instead of one-off handouts, each visit was planned around a real household need: a month of dry rations, cooking utensils, school stationery for the children, or a repair that made the home livable again.\n\n### How it works\n\n- Members survey and verify needs with local officers and teachers\n- The executive committee budgets each family visit transparently\n- Leos personally deliver the goods and spend time with each family\n- Progress is followed up across the year, not left at the doorstep\n\n### Why it matters\n\nHunger is rarely just about food. A family that can eat this month can send its children to school, keep a job, and hold its dignity. Manudamin Perata is our commitment that no Rahula effort starts far from home.",
+      "gallery": [
+        "/assets/img/project-manudamin.jpg",
+        "/assets/img/fellowship.jpg"
+      ],
+      "videoUrl": "",
+      "participants": "32",
+      "beneficiaries": "180",
+      "hours": "410",
+      "featured": true,
+      "status": "published",
+      "createdAt": "2025-06-01T09:00:00.000Z"
+    }
+  ],
+  "newsletters": [
+    {
+      "id": "nl-pride-01",
+      "slug": "the-pride-2025-issue-01",
+      "title": "The Pride",
+      "issue": "Volume 01 · 2025/26",
+      "date": "2026-10-12",
+      "editor": "Editorial Committee, Leo Club of Rahula College",
+      "cover": "/assets/img/newsletter-cover.jpg",
+      "excerpt": "Our flagship magazine opens with Manudamin Perata, a look back at Suwasariyata Athwelak, letters from the president and editor, and the story of how Rahula Leos became one of the most decorated school Leo clubs in District 306.",
+      "body": "### In this issue\n\n- **From the president's desk** — a letter on what it means to lead with humanity.\n- **Cover story: Manudamin Perata** — inside our signature community programme.\n- **Health camp diary** — a volunteer's day at Suwasariyata Athwelak.\n- **Change-makers** — profile of a Rahula Leo who kept serving after school.\n- **Noticeboard** — upcoming projects and how you can join.",
+      "pdf": "",
+      "pages": [],
+      "status": "published",
+      "createdAt": "2025-11-20T10:00:00.000Z",
+      "updatedAt": "2026-12-08T18:13:06.110Z"
+    },
+    {
+      "id": "nl-exuberance-notes",
+      "slug": "exuberance-notes-2025",
+      "title": "Exuberance Notes",
+      "issue": "Special Edition · 2025",
+      "date": "2025-08-20",
+      "editor": "Editorial Committee",
+      "cover": "/assets/img/fellowship.jpg",
+      "excerpt": "A special edition collecting the best of our Exuberance series — motivational letters, exam-season study guides and the voices that kept Rahula's students going.",
+      "body": "### Inside\n\n- Letters to a student sitting O/Ls\n- Five routines that helped our highest achievers\n- Voices of former Rahula students\n- The year ahead in projects",
+      "pdf": "",
+      "pages": [],
+      "status": "published",
+      "createdAt": "2025-08-25T10:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": "post-the-pride",
+      "slug": "the-pride-vol-01-launch",
+      "title": "The Pride — Volume 01 is here",
+      "category": "Newsletter",
+      "date": "2026-10-12",
+      "image": "/assets/img/newsletter-cover.jpg",
+      "excerpt": "Update: the club's magazine, The Pride, is being published this year. First volume coming soon — submissions open to all members and Old Rahulians.",
+      "body": "The Editorial Committee is finalising the first volume of The Pride — an annual magazine telling the club's stories in print.\n\nMembers and Old Rahulians who would like to contribute photography, poetry or reports from past projects are invited to contact the editorial committee. Deadline for Volume 01 submissions will be announced on our social pages.",
+      "pinned": false,
+      "status": "published",
+      "createdAt": "2026-02-11T10:00:00.000Z"
+    },
+    {
+      "id": "post-charter-2025",
+      "slug": "new-executive-committee-installed",
+      "title": "A new executive committee takes the reins for 2025/26",
+      "category": "Installation",
+      "date": "2025-10-18",
+      "image": "/assets/img/leadership-workshop.jpg",
+      "excerpt": "The club installed its 2025/26 executive committee at a ceremony in Matara, with district officials, proud parents and members present.",
+      "body": "The Leo Club of Rahula College installed its executive committee for the 2025/26 Leostic year, with district officials, the Lions Club of Matara, teachers and parents in attendance.\n\nIncoming officers committed to three priorities for the year: deepening Manudamin Perata family visits, launching a school-wide coastal awareness programme, and publishing The Pride magazine twice this year.\n\nThe outgoing committee was thanked for a year of remarkable service and fellowship.",
+      "pinned": false,
+      "status": "published",
+      "createdAt": "2025-10-19T10:00:00.000Z"
+    },
+    {
+      "id": "post-leo-district-win",
+      "slug": "most-outstanding-school-leo-club",
+      "title": "Rahula Leos named Most Outstanding School Leo Club in 306 A2",
+      "category": "Award",
+      "date": "2024-06-30",
+      "image": "/assets/img/fellowship.jpg",
+      "excerpt": "At the Leo District 306 A2 Conference, the Leo Club of Rahula College was recognised as the Most Outstanding School Leo Club — and Leo Pramukha Wageesha as the Most Outstanding School Leo Club President.",
+      "body": "Two years of service were honoured in one evening at the Leo District 306 A2 Conference in 2024. The club took the district's top school-club honour, while Leo Pramukha Wageesha was named Most Outstanding School Leo Club President and placed among the Excellent Top 10 Presidents of the district.\n\nThe awards followed a Leostic year in which Rahula Leos ran Manudamin Perata, Suwasariyata Athwelak, Nayakathwayata Athwelak and Exuberance while keeping over 60 members active and engaged.\n\nTo every member, past and present: this belongs to you. To the clubs who contested with us — thank you for raising the bar.",
+      "pinned": true,
+      "status": "published",
+      "createdAt": "2025-02-01T10:00:00.000Z"
+    }
+  ],
+  "presidents": [
+    {
+      "id": "pres-2026",
+      "year": "2025/26",
+      "name": "Leo Chathum Pathirana",
+      "note": "Current president",
+      "current": true,
+      "photo": ""
+    },
+    {
+      "id": "pres-2025",
+      "year": "2024/25",
+      "name": "Leo Tharusha Dimantha",
+      "note": "",
+      "photo": ""
+    },
+    {
+      "id": "pres-2024",
+      "year": "2023/24",
+      "name": "Leo Pramukha Wageesha",
+      "note": "Most Outstanding School Leo Club President, District 306 A2",
+      "photo": ""
+    },
+    {
+      "id": "pres-2023",
+      "year": "2022/23",
+      "name": "Leo Thisath Sanchuka",
+      "note": "",
+      "photo": ""
+    },
+    {
+      "id": "pres-2022",
+      "year": "2021/22",
+      "name": "Leo Vinura Manasa",
+      "note": "",
+      "photo": ""
+    },
+    {
+      "id": "pres-2021",
+      "year": "2020/21",
+      "name": "Leo Sahan Reshan",
+      "note": "",
+      "photo": ""
+    },
+    {
+      "id": "pres-2020",
+      "year": "2019/20",
+      "name": "Leo Randula Kalubowila",
+      "note": "",
+      "photo": ""
+    },
+    {
+      "id": "pres-2019",
+      "year": "2018/19",
+      "name": "Leo Pasindu Dulanjana",
+      "note": "",
+      "photo": ""
+    },
+    {
+      "id": "pres-2018",
+      "year": "2017/18",
+      "name": "Leo Uvin Malshan",
+      "note": "Charter President",
+      "photo": ""
+    }
+  ],
+  "awards": [
+    {
+      "title": "Most Outstanding School Leo Club",
+      "body": "One of the most decorated school Leo clubs in Sri Lanka.",
+      "year": "2023/24"
+    },
+    {
+      "title": "Second Runners-up, Best School Leo Club in Sri Lanka",
+      "body": "Multiple District 306 recognition at national level.",
+      "year": "2019/20"
+    },
+    {
+      "title": "Most Outstanding School Leo Club President",
+      "body": "Awarded to Leo Pramukha Wageesha, District 306 A2.",
+      "year": "2023/24"
+    }
+  ]
+}
